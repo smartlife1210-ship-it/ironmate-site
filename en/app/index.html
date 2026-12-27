@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IronMate – Workout Log App with Auto-Filled Weights, AI Coach &amp; Push-Up Counter</title>
+<meta name="description" content="IronMate is a free workout log for iPhone: know what to train in 10 seconds, last weights filled in, tick to log. An AI coach answers what to train today, your phone counts push-ups, and runs are tracked too.">
+<link rel="canonical" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/app/">
+<link rel="alternate" hreflang="en" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/app/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://smartlife1210-ship-it.github.io/ironmate-site/app/">
+<link rel="alternate" hreflang="x-default" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/app/">
+<meta property="og:title" content="IronMate – Workout Log App with Auto-Filled Weights, AI Coach &amp; Push-Up Counter">
+<meta property="og:description" content="IronMate is a free workout log for iPhone: know what to train in 10 seconds, last weights filled in, tick to log. An AI coach answers what to train today, your phone counts push-ups, and runs are tracked too.">
+<meta property="og:url" content="https://smartlife1210-ship-it.github.io/ironmate-site/en/app/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://smartlife1210-ship-it.github.io/ironmate-site/store16en/01-home.png">
+<meta name="theme-color" content="#111214">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is IronMate free?","acceptedAnswer":{"@type":"Answer","text":"Logging, routines, push-ups and runs are free, with no ads. IronMate Pro is an optional subscription with more AI coach chats, weight suggestions, advanced analysis and running plans."}},{"@type":"Question","name":"Do I have to sign up?","acceptedAnswer":{"@type":"Answer","text":"No. Tap \"Start without signing in\" and your log stays on your phone. Sign in to back up to the cloud and restore it on a new phone."}},{"@type":"Question","name":"Is there an Android version?","acceptedAnswer":{"@type":"Answer","text":"The Android version is in testing and coming soon. For now IronMate is on iPhone."}},{"@type":"Question","name":"Is my training data safe?","acceptedAnswer":{"@type":"Answer","text":"Without an account your data stays on your phone; with an account, your cloud backup can only be read by you. See the privacy policy for details."}}]}</script>
+<style>
+:root{color-scheme:dark;--bg:#111214;--card:#1c1d21;--line:#33343a;--text:#f4f4f5;--sub:#a8a8ae;--o:#ff6b3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--o)}
+header{position:sticky;top:0;z-index:5;background:rgba(17,18,20,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:0 12px 0 0}
+nav{flex:1;min-width:0;display:flex;gap:0;overflow-x:auto;padding:8px 0 8px 8px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+@media (max-width:379px){.top-dl .long{display:none}}
+.top-dl{flex:none;background:var(--o);color:#111;font-weight:800;text-decoration:none;border-radius:999px;padding:0 14px;min-height:40px;display:flex;align-items:center;font-size:15px}
+nav a{flex:none;color:var(--sub);text-decoration:none;padding:8px 7px;border-radius:999px;font-size:16px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current]{color:var(--text);font-weight:800;box-shadow:inset 0 -3px 0 var(--o);border-radius:0}
+main{max-width:860px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:28px;line-height:1.25;margin:8px 0 6px}
+h2{font-size:22px;margin:30px 0 10px}
+h3{font-size:20px;margin:0 0 6px}
+.lead{color:var(--sub);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+label{display:block;font-size:16px;color:var(--sub);margin:8px 0 4px}
+input,select{width:100%;font:inherit;font-size:20px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0c0c0e;color:var(--text);min-height:48px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg{display:flex;gap:8px;margin:4px 0 6px}
+.seg button{flex:1;font:inherit;font-size:17px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:#0c0c0e;color:var(--sub);cursor:pointer}
+.seg button[aria-pressed="true"]{background:#2b1b17;border-color:var(--o);color:var(--text);font-weight:800}
+.big{font-size:40px;font-weight:900;color:var(--o);line-height:1.2;margin:10px 0 0}
+.note{font-size:15px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:center}
+th{color:var(--sub);font-weight:600}
+td:first-child,th:first-child{text-align:left}
+.scroll{overflow-x:auto}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.dl{background:linear-gradient(135deg,#2b1b17,#1c1d21);border:1px solid #5a2e20}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--o);color:#111;font-weight:800;text-decoration:none;border-radius:14px;padding:14px;margin-top:12px;min-height:52px;font-size:19px}
+.btn.off{background:#2a2b30;color:var(--sub);pointer-events:none}
+.src{font-size:14px;color:var(--sub)}
+footer{max-width:860px;margin:0 auto;padding:24px 16px 40px;color:var(--sub);font-size:15px;border-top:1px solid var(--line)}
+@media (min-width:760px){h1{font-size:36px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="bar"><nav aria-label="Menu"><a href="../app/" aria-current="page">IronMate</a><a href="../1rm/">1RM</a><a href="../pace/">Pace</a><a href="../pushup/">Push-ups</a><a href="../rest/">Rest</a></nav><a class="top-dl" data-dl="en-app-top" href="https://apps.apple.com/us/app/ironmate-workout-log-gym/id6832405827?pt=129766516&amp;ct=seo_en_app_top&amp;mt=8">Get<span class="long">&nbsp;it free</span></a></div></header>
+<main>
+<h1>IronMate: open it and know what to train in 10 seconds</h1>
+<p class="lead">Lifting log, AI coach, push-ups and running in one app.</p>
+
+<div class="grid2">
+<div class="card"><h2 style="margin-top:0">Last weights filled in</h2><p>Every exercise shows what you did last time. Enter the first set and the rest fill in; tick to log, and the rest timer starts by itself.</p></div>
+<div class="card"><h2 style="margin-top:0">An AI coach that remembers you</h2><p>It reads your training log to answer what to train today, how to break a plateau and how to plan your week. Try 3 questions without signing up, then 5 free a day.</p></div>
+<div class="card"><h2 style="margin-top:0">Push-up counter</h2><p>Put your phone on the floor and the front camera counts and calls out your reps, hands-free. Includes a 60-second challenge.</p></div>
+<div class="card"><h2 style="margin-top:0">Running log</h2><p>Runs import from Apple Health, with weekly goals, race countdowns and shoe mileage. Share results as a transparent Instagram Stories sticker. Running plans are a Pro feature.</p></div>
+</div>
+<div class="card"><img src="../../store16en/01-home.png" alt="IronMate home screen: know what to train in 10 seconds" loading="lazy" style="width:100%;max-width:360px;display:block;margin:0 auto;border-radius:16px"></div>
+<h2>Free tools</h2>
+<div class="card"><ul>
+<li><a href="../1rm/">1RM calculator</a>: estimate your one-rep max in lb or kg</li>
+<li><a href="../pace/">Running pace calculator</a>: goal time to pace per mile</li>
+<li><a href="../pushup/">Push-up norms by age</a>: how many is good</li>
+<li><a href="../rest/">Rest between sets</a>: how long, by goal</li>
+</ul></div>
+<h2>Training tips</h2>
+<article class="card"><h3>What should a workout log track?</h3><p>At minimum, three things: <b>exercise, weight and reps</b>. With a record you know whether to add weight or hold; without one, you tend to lift the same weight by feel for months. Going further, add sets, rest time and how it felt (easy, just right, hard).</p></article>
+<article class="card"><h3>Why an app instead of a notebook?</h3><p>With a notebook you flip back to find last time and work out the next weight yourself. IronMate brings your last weights into today's workout and counts your weekly sets; with your permission the AI coach can see your log, so its answers fit you. Pro also charts your estimated 1RM over time.</p></article>
+<section class="card dl" aria-label="Download IronMate">
+<h2 style="margin-top:0">Download IronMate free</h2>
+<p class="note">IronMate is a workout log made by one independent developer in Taiwan. Open it and know what to train in 10 seconds, with your last weights already filled in and an AI coach that remembers you. Logging, routines, push-ups and runs are free.</p>
+<a class="btn" data-dl="en-app-ios" href="https://apps.apple.com/us/app/ironmate-workout-log-gym/id6832405827?pt=129766516&amp;ct=seo_en_app&amp;mt=8">Download free on the App Store (iPhone)</a>
+<span class="btn off">Android version coming soon</span>
+</section>
+<h2>FAQ</h2>
+<details><summary>Is IronMate free?</summary><p>Logging, routines, push-ups and runs are free, with no ads. IronMate Pro is an optional subscription with more AI coach chats, weight suggestions, advanced analysis and running plans.</p></details>
+<details><summary>Do I have to sign up?</summary><p>No. Tap "Start without signing in" and your log stays on your phone. Sign in to back up to the cloud and restore it on a new phone.</p></details>
+<details><summary>Is there an Android version?</summary><p>The Android version is in testing and coming soon. For now IronMate is on iPhone.</p></details>
+<details><summary>Is my training data safe?</summary><p>Without an account your data stays on your phone; with an account, your cloud backup can only be read by you. See the privacy policy for details.</p></details>
+<p class="src">Updated: 2026-12-26 · <a href="https://smartlife1210-ship-it.github.io/ironmate-site/app/" hreflang="zh-Hant-TW" lang="zh-Hant">中文</a></p>
+</main>
+<footer>
+<p>IronMate · <a href="https://smartlife1210-ship-it.github.io/ironmate-site/privacy-en/">Privacy Policy</a> · <a href="mailto:smartlife1210@gmail.com">Feedback</a></p>
+</footer>
+
+<script>(function(){if(!/github.io$/.test(location.hostname))return;var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter='https://shujingtong.goatcounter.com/count';document.body.appendChild(s);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-dl]');if(a&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'ironmate-download-'+a.dataset.dl,title:'IronMate: download tap ('+a.dataset.dl+')',event:true})},true)})();</script>
+</body>
+</html>

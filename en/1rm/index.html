@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1RM Calculator (lb &amp; kg) – One-Rep Max Chart for Bench, Squat, Deadlift</title>
+<meta name="description" content="Enter the weight and reps you did to estimate your one-rep max in pounds or kilograms. Includes a 60–100% percentage chart, reps per percentage, and how much weight to add next time.">
+<link rel="canonical" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/1rm/">
+<link rel="alternate" hreflang="en" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/1rm/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://smartlife1210-ship-it.github.io/ironmate-site/1rm/">
+<link rel="alternate" hreflang="x-default" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/1rm/">
+<meta property="og:title" content="1RM Calculator (lb &amp; kg) – One-Rep Max Chart for Bench, Squat, Deadlift">
+<meta property="og:description" content="Enter the weight and reps you did to estimate your one-rep max in pounds or kilograms. Includes a 60–100% percentage chart, reps per percentage, and how much weight to add next time.">
+<meta property="og:url" content="https://smartlife1210-ship-it.github.io/ironmate-site/en/1rm/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://smartlife1210-ship-it.github.io/ironmate-site/store16en/01-home.png">
+<meta name="theme-color" content="#111214">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a 1RM?","acceptedAnswer":{"@type":"Answer","text":"Your one-rep max (1RM) is the heaviest weight you can lift once for a given exercise. It's often used to set training weights; for example, muscle-building work usually uses about 65–85% of 1RM."}},{"@type":"Question","name":"Do I have to actually test my 1RM?","acceptedAnswer":{"@type":"Answer","text":"No. Testing means adding weight until you can only do one rep, which can be risky without good form and a spotter. Estimating from a normal training set is safer."}},{"@type":"Question","name":"Can I use a high-rep set, like 20 reps?","acceptedAnswer":{"@type":"Answer","text":"You can, but it's less accurate. Fewer reps give a better estimate, so sets of 3–10 work best. IronMate counts anything above 12 reps as 12."}},{"@type":"Question","name":"Why do different formulas give different numbers?","acceptedAnswer":{"@type":"Answer","text":"They make different assumptions. For 225 lb × 5, Epley gives about 263 lb and Brzycki about 253 lb. Pick one formula and stick with it to track your progress."}},{"@type":"Question","name":"Does IronMate calculate my 1RM automatically?","acceptedAnswer":{"@type":"Answer","text":"Yes. IronMate Pro estimates your 1RM from every set you log and charts the trend, so you can see whether you're getting stronger."}}]}</script>
+<style>
+:root{color-scheme:dark;--bg:#111214;--card:#1c1d21;--line:#33343a;--text:#f4f4f5;--sub:#a8a8ae;--o:#ff6b3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--o)}
+header{position:sticky;top:0;z-index:5;background:rgba(17,18,20,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:0 12px 0 0}
+nav{flex:1;min-width:0;display:flex;gap:0;overflow-x:auto;padding:8px 0 8px 8px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+@media (max-width:379px){.top-dl .long{display:none}}
+.top-dl{flex:none;background:var(--o);color:#111;font-weight:800;text-decoration:none;border-radius:999px;padding:0 14px;min-height:40px;display:flex;align-items:center;font-size:15px}
+nav a{flex:none;color:var(--sub);text-decoration:none;padding:8px 7px;border-radius:999px;font-size:16px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current]{color:var(--text);font-weight:800;box-shadow:inset 0 -3px 0 var(--o);border-radius:0}
+main{max-width:860px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:28px;line-height:1.25;margin:8px 0 6px}
+h2{font-size:22px;margin:30px 0 10px}
+h3{font-size:20px;margin:0 0 6px}
+.lead{color:var(--sub);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+label{display:block;font-size:16px;color:var(--sub);margin:8px 0 4px}
+input,select{width:100%;font:inherit;font-size:20px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0c0c0e;color:var(--text);min-height:48px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg{display:flex;gap:8px;margin:4px 0 6px}
+.seg button{flex:1;font:inherit;font-size:17px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:#0c0c0e;color:var(--sub);cursor:pointer}
+.seg button[aria-pressed="true"]{background:#2b1b17;border-color:var(--o);color:var(--text);font-weight:800}
+.big{font-size:40px;font-weight:900;color:var(--o);line-height:1.2;margin:10px 0 0}
+.note{font-size:15px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:center}
+th{color:var(--sub);font-weight:600}
+td:first-child,th:first-child{text-align:left}
+.scroll{overflow-x:auto}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.dl{background:linear-gradient(135deg,#2b1b17,#1c1d21);border:1px solid #5a2e20}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--o);color:#111;font-weight:800;text-decoration:none;border-radius:14px;padding:14px;margin-top:12px;min-height:52px;font-size:19px}
+.btn.off{background:#2a2b30;color:var(--sub);pointer-events:none}
+.src{font-size:14px;color:var(--sub)}
+footer{max-width:860px;margin:0 auto;padding:24px 16px 40px;color:var(--sub);font-size:15px;border-top:1px solid var(--line)}
+@media (min-width:760px){h1{font-size:36px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="bar"><nav aria-label="Menu"><a href="../app/">IronMate</a><a href="../1rm/" aria-current="page">1RM</a><a href="../pace/">Pace</a><a href="../pushup/">Push-ups</a><a href="../rest/">Rest</a></nav><a class="top-dl" data-dl="en-1rm-top" href="https://apps.apple.com/us/app/ironmate-workout-log-gym/id6832405827?pt=129766516&amp;ct=seo_en_1rm_top&amp;mt=8">Get<span class="long">&nbsp;it free</span></a></div></header>
+<main>
+<h1>1RM Calculator: estimate your one-rep max from any set</h1>
+<p class="lead">Your 1RM is the most weight you can lift for a single rep. You don't have to test it: a normal training set is enough to estimate it.</p>
+
+<section class="card" aria-label="1RM calculator">
+<div class="seg" role="group" aria-label="Unit"><button type="button" data-u="lb" aria-pressed="true">lb</button><button type="button" data-u="kg" aria-pressed="false">kg</button></div>
+<div class="row">
+<div><label for="w">Weight (<span class="u">lb</span>)</label><input id="w" type="number" inputmode="decimal" value="225" min="1" step="0.5"></div>
+<div><label for="r">Reps</label><input id="r" type="number" inputmode="numeric" value="5" min="1" max="30"></div>
+</div>
+<p class="big" id="out"></p>
+<p class="note">Formula: weight × (1 + reps ÷ 30), the Epley formula, the same one IronMate uses. Estimates above 12 reps are less accurate, so anything above 12 counts as 12.</p>
+</section>
+<h2>1RM percentage chart</h2>
+<div class="card scroll"><table id="tbl"><thead><tr><th>Intensity</th><th>Weight (<span class="u">lb</span>)</th><th>About how many reps</th></tr></thead><tbody>
+<tr data-p="1"><td>100%</td><td class="kg"></td><td>1</td></tr><tr data-p="0.95"><td>95%</td><td class="kg"></td><td>2</td></tr><tr data-p="0.9"><td>90%</td><td class="kg"></td><td>3</td></tr><tr data-p="0.85"><td>85%</td><td class="kg"></td><td>5</td></tr><tr data-p="0.8"><td>80%</td><td class="kg"></td><td>8</td></tr><tr data-p="0.75"><td>75%</td><td class="kg"></td><td>10</td></tr><tr data-p="0.7"><td>70%</td><td class="kg"></td><td>13</td></tr><tr data-p="0.65"><td>65%</td><td class="kg"></td><td>16</td></tr><tr data-p="0.6"><td>60%</td><td class="kg"></td><td>20</td></tr>
+</tbody></table></div>
+<p class="note">The rep counts come from the same formula worked backwards. Every person and every lift is a little different.</p>
+<h2>How much weight to add next time</h2>
+<div class="card"><table><thead><tr><th>Lift type</th><th>Pounds</th><th>Kilograms</th></tr></thead><tbody>
+<tr><td>Barbell upper body (bench, overhead press, row)</td><td>5 lb</td><td>2.5 kg</td></tr>
+<tr><td>Barbell lower body (squat, deadlift)</td><td>10 lb</td><td>5 kg</td></tr>
+<tr><td>Dumbbells</td><td>5 lb</td><td>2 kg</td></tr>
+</tbody></table>
+<p class="note">This is IronMate's rule: hit every target rep on every set and you add this much next time; miss reps and you keep the weight.</p></div>
+<h2>Training tips</h2>
+<article class="card"><h3>Progressive overload: why you keep getting stronger</h3><p>Your body adapts only to the challenge it gets. Same weight and reps every week and progress stalls, so add a little at a time: fill your reps first, then add weight. The American College of Sports Medicine lists progression as the first principle and suggests beginners start with a weight they can lift 8–12 times.</p><p class="src">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/19204579/">ACSM 2009, Progression Models in Resistance Training for Healthy Adults</a></p></article>
+<article class="card"><h3>RPE and RIR: control effort by reps left in the tank</h3><p>RIR is how many more reps you could have done after a set. RPE turns that into a 1–10 score: RPE 10 means nothing left, RPE 9 means one more rep, RPE 8 means two more. On tired or short-sleep days, picking the weight by RPE fits how you feel better than a fixed percentage. Most training sits around RPE 7–9; you don't need to go to failure every set.</p><p class="src">Source: <a href="https://core.ac.uk/download/85256189.pdf">Helms et al. 2016, Application of the Repetitions in Reserve-Based RPE Scale</a></p></article>
+<article class="card"><h3>How often should you check your 1RM?</h3><p>You don't need to test it. Every logged set gives an estimated 1RM; what matters is whether the trend goes up over a few weeks. Only when you stay stuck for several sessions is it time to change the plan, like a different rep range or a lighter week.</p></article>
+<section class="card dl" aria-label="Download IronMate">
+<h2 style="margin-top:0">Your last weights filled in, your progress visible</h2>
+<p class="note">IronMate is a workout log made by one independent developer in Taiwan. Open it and know what to train in 10 seconds, with your last weights already filled in and an AI coach that remembers you. Logging, routines, push-ups and runs are free.</p>
+<a class="btn" data-dl="en-1rm-ios" href="https://apps.apple.com/us/app/ironmate-workout-log-gym/id6832405827?pt=129766516&amp;ct=seo_en_1rm&amp;mt=8">Download free on the App Store (iPhone)</a>
+<span class="btn off">Android version coming soon</span>
+</section>
+<h2>FAQ</h2>
+<details><summary>What is a 1RM?</summary><p>Your one-rep max (1RM) is the heaviest weight you can lift once for a given exercise. It's often used to set training weights; for example, muscle-building work usually uses about 65–85% of 1RM.</p></details>
+<details><summary>Do I have to actually test my 1RM?</summary><p>No. Testing means adding weight until you can only do one rep, which can be risky without good form and a spotter. Estimating from a normal training set is safer.</p></details>
+<details><summary>Can I use a high-rep set, like 20 reps?</summary><p>You can, but it's less accurate. Fewer reps give a better estimate, so sets of 3–10 work best. IronMate counts anything above 12 reps as 12.</p></details>
+<details><summary>Why do different formulas give different numbers?</summary><p>They make different assumptions. For 225 lb × 5, Epley gives about 263 lb and Brzycki about 253 lb. Pick one formula and stick with it to track your progress.</p></details>
+<details><summary>Does IronMate calculate my 1RM automatically?</summary><p>Yes. IronMate Pro estimates your 1RM from every set you log and charts the trend, so you can see whether you're getting stronger.</p></details>
+<p class="src">Updated: 2026-12-26 · <a href="https://smartlife1210-ship-it.github.io/ironmate-site/1rm/" hreflang="zh-Hant-TW" lang="zh-Hant">中文</a></p>
+</main>
+<footer>
+<p>IronMate · <a href="https://smartlife1210-ship-it.github.io/ironmate-site/privacy-en/">Privacy Policy</a> · <a href="mailto:smartlife1210@gmail.com">Feedback</a></p>
+</footer>
+<script>
+(function(){var w=document.getElementById('w'),r=document.getElementById('r'),o=document.getElementById('out'),u='lb';
+function f(){var x=parseFloat(w.value),n=parseInt(r.value,10);if(!(x>0&&n>0)){o.textContent='—';return;}
+var one=x*(1+Math.min(n,12)/30),step=u==='lb'?5:2.5;o.textContent='Estimated 1RM: '+(u==='lb'?Math.round(one):one.toFixed(1))+' '+u;
+document.querySelectorAll('#tbl tr[data-p]').forEach(function(t){var q=parseFloat(t.dataset.p),v=q===1?one:Math.round(one*q/step)*step;t.querySelector('.kg').textContent=u==='lb'?Math.round(v):v.toFixed(1);});}
+document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){if(b.dataset.u===u)return;var x=parseFloat(w.value);u=b.dataset.u;
+if(x>0)w.value=u==='kg'?(Math.round(x*0.45359237*2)/2):Math.round(x/0.45359237);
+document.querySelectorAll('.seg button').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.u===u);});document.querySelectorAll('.u').forEach(function(s){s.textContent=u;});f();});});
+w.addEventListener('input',f);r.addEventListener('input',f);f();})();
+</script>
+<script>(function(){if(!/github.io$/.test(location.hostname))return;var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter='https://shujingtong.goatcounter.com/count';document.body.appendChild(s);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-dl]');if(a&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'ironmate-download-'+a.dataset.dl,title:'IronMate: download tap ('+a.dataset.dl+')',event:true})},true)})();</script>
+</body>
+</html>

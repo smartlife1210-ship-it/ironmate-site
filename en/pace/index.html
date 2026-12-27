@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Running Pace Calculator – Pace per Mile &amp; Km, Marathon and Half Marathon Pace Chart</title>
+<meta name="description" content="Enter a distance and goal time to get your pace per mile and per kilometer, plus speed in mph. Includes a 5K, 10K, half marathon and marathon pace chart, from sub-2 half to sub-4 marathon.">
+<link rel="canonical" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/pace/">
+<link rel="alternate" hreflang="en" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/pace/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://smartlife1210-ship-it.github.io/ironmate-site/pace/">
+<link rel="alternate" hreflang="x-default" href="https://smartlife1210-ship-it.github.io/ironmate-site/en/pace/">
+<meta property="og:title" content="Running Pace Calculator – Pace per Mile &amp; Km, Marathon and Half Marathon Pace Chart">
+<meta property="og:description" content="Enter a distance and goal time to get your pace per mile and per kilometer, plus speed in mph. Includes a 5K, 10K, half marathon and marathon pace chart, from sub-2 half to sub-4 marathon.">
+<meta property="og:url" content="https://smartlife1210-ship-it.github.io/ironmate-site/en/pace/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://smartlife1210-ship-it.github.io/ironmate-site/store16en/01-home.png">
+<meta name="theme-color" content="#111214">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate running pace?","acceptedAnswer":{"@type":"Answer","text":"Pace = time ÷ distance. For example, 3 miles in 30 minutes is a 10:00 per mile pace; 10 km in 60 minutes is 6:00 per km."}},{"@type":"Question","name":"How do I convert pace to mph?","acceptedAnswer":{"@type":"Answer","text":"Speed (mph) = 60 ÷ pace in minutes per mile. A 10:00 mile is 6.0 mph; an 8:00 mile is 7.5 mph."}},{"@type":"Question","name":"What pace do I need for a sub-4 marathon?","acceptedAnswer":{"@type":"Answer","text":"To finish 26.2 miles in under 4 hours you need to average faster than 9:09 per mile (5:41 per km). A sub-2 half marathon is the same pace."}},{"@type":"Question","name":"How does IronMate track runs?","acceptedAnswer":{"@type":"Answer","text":"On iPhone, IronMate imports runs from Apple Health automatically (Apple Watch, Garmin, Strava and more), or you can log them by hand. It shows your pace, weekly distance, race countdown and shoe mileage; running plans are a Pro feature. You can share your result as a transparent sticker to Instagram Stories."}}]}</script>
+<style>
+:root{color-scheme:dark;--bg:#111214;--card:#1c1d21;--line:#33343a;--text:#f4f4f5;--sub:#a8a8ae;--o:#ff6b3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--o)}
+header{position:sticky;top:0;z-index:5;background:rgba(17,18,20,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:0 12px 0 0}
+nav{flex:1;min-width:0;display:flex;gap:0;overflow-x:auto;padding:8px 0 8px 8px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+@media (max-width:379px){.top-dl .long{display:none}}
+.top-dl{flex:none;background:var(--o);color:#111;font-weight:800;text-decoration:none;border-radius:999px;padding:0 14px;min-height:40px;display:flex;align-items:center;font-size:15px}
+nav a{flex:none;color:var(--sub);text-decoration:none;padding:8px 7px;border-radius:999px;font-size:16px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current]{color:var(--text);font-weight:800;box-shadow:inset 0 -3px 0 var(--o);border-radius:0}
+main{max-width:860px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:28px;line-height:1.25;margin:8px 0 6px}
+h2{font-size:22px;margin:30px 0 10px}
+h3{font-size:20px;margin:0 0 6px}
+.lead{color:var(--sub);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+label{display:block;font-size:16px;color:var(--sub);margin:8px 0 4px}
+input,select{width:100%;font:inherit;font-size:20px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0c0c0e;color:var(--text);min-height:48px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg{display:flex;gap:8px;margin:4px 0 6px}
+.seg button{flex:1;font:inherit;font-size:17px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:#0c0c0e;color:var(--sub);cursor:pointer}
+.seg button[aria-pressed="true"]{background:#2b1b17;border-color:var(--o);color:var(--text);font-weight:800}
+.big{font-size:40px;font-weight:900;color:var(--o);line-height:1.2;margin:10px 0 0}
+.note{font-size:15px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:center}
+th{color:var(--sub);font-weight:600}
+td:first-child,th:first-child{text-align:left}
+.scroll{overflow-x:auto}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.dl{background:linear-gradient(135deg,#2b1b17,#1c1d21);border:1px solid #5a2e20}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--o);color:#111;font-weight:800;text-decoration:none;border-radius:14px;padding:14px;margin-top:12px;min-height:52px;font-size:19px}
+.btn.off{background:#2a2b30;color:var(--sub);pointer-events:none}
+.src{font-size:14px;color:var(--sub)}
+footer{max-width:860px;margin:0 auto;padding:24px 16px 40px;color:var(--sub);font-size:15px;border-top:1px solid var(--line)}
+@media (min-width:760px){h1{font-size:36px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="bar"><nav aria-label="Menu"><a href="../app/">IronMate</a><a href="../1rm/">1RM</a><a href="../pace/" aria-current="page">Pace</a><a href="../pushup/">Push-ups</a><a href="../rest/">Rest</a></nav><a class="top-dl" data-dl="en-pace-top" href="https://apps.apple.com/us/app/ironmate-workout-log-gym/id6832405827?pt=129766516&amp;ct=seo_en_pace_top&amp;mt=8">Get<span class="long">&nbsp;it free</span></a></div></header>
+<main>
+<h1>Running pace calculator: turn a goal time into pace per mile</h1>
+<p class="lead">Pick a distance, enter your goal time, and see how fast each mile (or kilometer) needs to be.</p>
+
+<section class="card" aria-label="Pace calculator">
+<label for="d">Distance</label>
+<select id="d"><option value="5">5K (3.1 mi)</option><option value="10">10K (6.2 mi)</option><option value="21.0975">Half marathon (13.1 mi)</option><option value="42.195">Marathon (26.2 mi)</option></select>
+<div class="row" style="grid-template-columns:1fr 1fr 1fr">
+<div><label for="hh">Hours</label><input id="hh" type="number" inputmode="numeric" value="0" min="0"></div>
+<div><label for="mm">Minutes</label><input id="mm" type="number" inputmode="numeric" value="30" min="0" max="59"></div>
+<div><label for="ss">Seconds</label><input id="ss" type="number" inputmode="numeric" value="0" min="0" max="59"></div>
+</div>
+<p class="big" id="pout"></p><p class="note" id="sout"></p>
+</section>
+<h2>How fast for common goals</h2>
+<div class="card"><table><thead><tr><th>Goal</th><th>Per mile</th><th>Per km</th></tr></thead><tbody>
+<tr><td>5K in 30 minutes</td><td>9:39</td><td>6:00</td></tr>
+<tr><td>10K in 1 hour</td><td>9:39</td><td>6:00</td></tr>
+<tr><td>Sub-2 half marathon</td><td>9:09</td><td>5:41</td></tr>
+<tr><td>Sub-4 marathon</td><td>9:09</td><td>5:41</td></tr>
+<tr><td>Sub-5 marathon</td><td>11:27</td><td>7:07</td></tr>
+</tbody></table></div>
+<h2>Pace chart (finish times)</h2>
+<div class="card scroll"><table><thead><tr><th>Per mile</th><th>Per km</th><th>mph</th><th>5K</th><th>10K</th><th>Half marathon</th><th>Marathon</th></tr></thead><tbody>
+<tr><td>6:00</td><td>3:44</td><td>10.0</td><td>18:38</td><td>37:17</td><td>1:18:39</td><td>2:37:19</td></tr>
+<tr><td>6:30</td><td>4:02</td><td>9.2</td><td>20:12</td><td>40:23</td><td>1:25:13</td><td>2:50:25</td></tr>
+<tr><td>7:00</td><td>4:21</td><td>8.6</td><td>21:45</td><td>43:30</td><td>1:31:46</td><td>3:03:32</td></tr>
+<tr><td>7:30</td><td>4:40</td><td>8.0</td><td>23:18</td><td>46:36</td><td>1:38:19</td><td>3:16:38</td></tr>
+<tr><td>8:00</td><td>4:58</td><td>7.5</td><td>24:51</td><td>49:43</td><td>1:44:53</td><td>3:29:45</td></tr>
+<tr><td>8:30</td><td>5:17</td><td>7.1</td><td>26:24</td><td>52:49</td><td>1:51:26</td><td>3:42:52</td></tr>
+<tr><td>9:00</td><td>5:36</td><td>6.7</td><td>27:58</td><td>55:55</td><td>1:57:59</td><td>3:55:58</td></tr>
+<tr><td>9:30</td><td>5:54</td><td>6.3</td><td>29:31</td><td>59:02</td><td>2:04:32</td><td>4:09:05</td></tr>
+<tr><td>10:00</td><td>6:13</td><td>6.0</td><td>31:04</td><td>1:02:08</td><td>2:11:06</td><td>4:22:11</td></tr>
+<tr><td>10:30</td><td>6:31</td><td>5.7</td><td>32:37</td><td>1:05:15</td><td>2:17:39</td><td>4:35:18</td></tr>
+<tr><td>11:00</td><td>6:50</td><td>5.5</td><td>34:11</td><td>1:08:21</td><td>2:24:12</td><td>4:48:24</td></tr>
+<tr><td>11:30</td><td>7:09</td><td>5.2</td><td>35:44</td><td>1:11:27</td><td>2:30:45</td><td>5:01:31</td></tr>
+<tr><td>12:00</td><td>7:27</td><td>5.0</td><td>37:17</td><td>1:14:34</td><td>2:37:19</td><td>5:14:38</td></tr>
+<tr><td>12:30</td><td>7:46</td><td>4.8</td><td>38:50</td><td>1:17:40</td><td>2:43:52</td><td>5:27:44</td></tr>
+<tr><td>13:00</td><td>8:05</td><td>4.6</td><td>40:23</td><td>1:20:47</td><td>2:50:25</td><td>5:40:51</td></tr>
+</tbody></table></div>
+<p class="note">Half marathon = 13.1 miles (21.0975 km); marathon = 26.2 miles (42.195 km).</p>
+<h2>Training tips</h2>
+<article class="card"><h3>How slow is an easy run? Use the talk test</h3><p>Most of your running should be easy. The simplest check is the talk test: if you can speak in full sentences but can't sing, that's moderate intensity; if you can only get out a few words, it's vigorous. A common beginner mistake is running every run too fast, which piles up fatigue.</p><p class="src">Source: <a href="https://www.cdc.gov/physical-activity-basics/measuring/">CDC, How to Measure Physical Activity Intensity</a></p></article>
+<article class="card"><h3>Predict your half and full marathon from a 5K</h3><table><thead><tr><th>5K time</th><th>10K</th><th>Half</th><th>Marathon</th></tr></thead><tbody><tr><td>25:00</td><td>52:07</td><td>1:55:00</td><td>3:59:47</td></tr><tr><td>30:00</td><td>1:02:33</td><td>2:18:00</td><td>4:47:44</td></tr><tr><td>35:00</td><td>1:12:58</td><td>2:41:00</td><td>5:35:41</td></tr></tbody></table><p>This is the Riegel formula: new time = old time × (new distance ÷ old distance)<sup>1.06</sup>. It assumes you've trained for the longer distance; predictions for marathons over 4 hours tend to be optimistic.</p><p class="src">Source: <a href="https://en.wikipedia.org/wiki/Peter_Riegel">Peter Riegel's race time formula</a></p></article>
+<article class="card"><h3>How much running per week is enough?</h3><p>The World Health Organization recommends 150–300 minutes of moderate aerobic activity a week for adults. Beginners can start with three easy 20–30 minute runs a week and add time or distance once that feels comfortable.</p><p class="src">Source: <a href="https://www.who.int/europe/news-room/fact-sheets/item/physical-activity">WHO physical activity recommendations</a></p></article>
+<section class="card dl" aria-label="Download IronMate">
+<h2 style="margin-top:0">Runs imported automatically, weekly distance tracked</h2>
+<p class="note">IronMate is a workout log made by one independent developer in Taiwan. Open it and know what to train in 10 seconds, with your last weights already filled in and an AI coach that remembers you. Logging, routines, push-ups and runs are free.</p>
+<a class="btn" data-dl="en-pace-ios" href="https://apps.apple.com/us/app/ironmate-workout-log-gym/id6832405827?pt=129766516&amp;ct=seo_en_pace&amp;mt=8">Download free on the App Store (iPhone)</a>
+<span class="btn off">Android version coming soon</span>
+</section>
+<h2>FAQ</h2>
+<details><summary>How do I calculate running pace?</summary><p>Pace = time ÷ distance. For example, 3 miles in 30 minutes is a 10:00 per mile pace; 10 km in 60 minutes is 6:00 per km.</p></details>
+<details><summary>How do I convert pace to mph?</summary><p>Speed (mph) = 60 ÷ pace in minutes per mile. A 10:00 mile is 6.0 mph; an 8:00 mile is 7.5 mph.</p></details>
+<details><summary>What pace do I need for a sub-4 marathon?</summary><p>To finish 26.2 miles in under 4 hours you need to average faster than 9:09 per mile (5:41 per km). A sub-2 half marathon is the same pace.</p></details>
+<details><summary>How does IronMate track runs?</summary><p>On iPhone, IronMate imports runs from Apple Health automatically (Apple Watch, Garmin, Strava and more), or you can log them by hand. It shows your pace, weekly distance, race countdown and shoe mileage; running plans are a Pro feature. You can share your result as a transparent sticker to Instagram Stories.</p></details>
+<p class="src">Updated: 2026-12-26 · <a href="https://smartlife1210-ship-it.github.io/ironmate-site/pace/" hreflang="zh-Hant-TW" lang="zh-Hant">中文</a></p>
+</main>
+<footer>
+<p>IronMate · <a href="https://smartlife1210-ship-it.github.io/ironmate-site/privacy-en/">Privacy Policy</a> · <a href="mailto:smartlife1210@gmail.com">Feedback</a></p>
+</footer>
+<script>
+(function(){var d=document.getElementById('d'),h=document.getElementById('hh'),m=document.getElementById('mm'),s=document.getElementById('ss'),po=document.getElementById('pout'),so=document.getElementById('sout');
+function f2(x){x=Math.round(x);var a=Math.floor(x/60),b=x%60;return a+':'+(b<10?'0':'')+b;}
+function f(){var t=(+h.value||0)*3600+(+m.value||0)*60+(+s.value||0),k=+d.value;if(!(t>0)){po.textContent='—';so.textContent='';return;}
+var pk=t/k,pm=pk*1.609344;po.textContent=f2(pm)+' per mile';so.textContent=f2(pk)+' per km · '+(3600/pm).toFixed(1)+' mph';}
+[d,h,m,s].forEach(function(e){e.addEventListener('input',f);});f();})();
+</script>
+<script>(function(){if(!/github.io$/.test(location.hostname))return;var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter='https://shujingtong.goatcounter.com/count';document.body.appendChild(s);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-dl]');if(a&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'ironmate-download-'+a.dataset.dl,title:'IronMate: download tap ('+a.dataset.dl+')',event:true})},true)})();</script>
+</body>
+</html>
