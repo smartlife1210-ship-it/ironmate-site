@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>半馬配速表｜半馬破 2 要跑多快、每 5 公里分段時間</title>
+<meta name="description" content="半馬配速表：完賽時間 1:20～3:10 對照每公里配速和時速，半馬破 2、破 2:30 每 5 公里要在幾分鐘內到；輸入目標時間自動算分段。">
+<link rel="canonical" href="https://smartlife1210-ship-it.github.io/ironmate-site/half-marathon/">
+
+<meta property="og:title" content="半馬配速表｜半馬破 2 要跑多快、每 5 公里分段時間">
+<meta property="og:description" content="半馬配速表：完賽時間 1:20～3:10 對照每公里配速和時速，半馬破 2、破 2:30 每 5 公里要在幾分鐘內到；輸入目標時間自動算分段。">
+<meta property="og:url" content="https://smartlife1210-ship-it.github.io/ironmate-site/half-marathon/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://smartlife1210-ship-it.github.io/ironmate-site/store152/01-home.png">
+<meta name="theme-color" content="#111214">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"半馬破 2 小時要跑多快？","acceptedAnswer":{"@type":"Answer","text":"平均配速要快於每公里 5:41，時速約 10.5 公里；10 公里大約要在 56:53 內到。"}},{"@type":"Question","name":"半馬 2 小時 30 分要多快？","acceptedAnswer":{"@type":"Answer","text":"每公里 7:07，時速約 8.4 公里。"}},{"@type":"Question","name":"半馬是幾公里？","acceptedAnswer":{"@type":"Answer","text":"21.0975 公里，是全程馬拉松（42.195 公里）的一半。"}},{"@type":"Question","name":"半馬關門時間多久？","acceptedAnswer":{"@type":"Answer","text":"每場比賽不一樣，報名前請看大會公告的關門時間和各關卡時間。"}},{"@type":"Question","name":"鐵友可以設定比賽倒數嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。在鐵友的「我的比賽」加上比賽日期和目標，首頁會倒數；跑步課表（Pro）會依比賽日安排練習。"}}]}</script>
+<style>
+:root{color-scheme:dark;--bg:#111214;--card:#1c1d21;--line:#33343a;--text:#f4f4f5;--sub:#a8a8ae;--o:#ff6b3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.7 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+a{color:var(--o)}
+header{position:sticky;top:0;z-index:5;background:rgba(17,18,20,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:0 12px 0 0}
+nav{flex:1;min-width:0;display:flex;gap:0;overflow-x:auto;padding:8px 0 8px 8px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+@media (max-width:379px){.top-dl .long{display:none}}
+.top-dl{flex:none;background:var(--o);color:#111;font-weight:800;text-decoration:none;border-radius:999px;padding:0 14px;min-height:40px;display:flex;align-items:center;font-size:15px}
+nav a{flex:none;color:var(--sub);text-decoration:none;padding:8px 7px;border-radius:999px;font-size:16px;min-height:44px;display:flex;align-items:center}
+nav a[aria-current]{color:var(--text);font-weight:800;box-shadow:inset 0 -3px 0 var(--o);border-radius:0}
+main{max-width:860px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:28px;line-height:1.3;margin:8px 0 6px}
+h2{font-size:22px;margin:30px 0 10px}
+h3{font-size:20px;margin:0 0 6px}
+.lead{color:var(--sub);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+label{display:block;font-size:16px;color:var(--sub);margin:8px 0 4px}
+input,select{width:100%;font:inherit;font-size:20px;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0c0c0e;color:var(--text);min-height:48px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.big{font-size:40px;font-weight:900;color:var(--o);line-height:1.2;margin:10px 0 0}
+.note{font-size:15px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:center}
+th{color:var(--sub);font-weight:600}
+td:first-child,th:first-child{text-align:left}
+.scroll{overflow-x:auto}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.dl{background:linear-gradient(135deg,#2b1b17,#1c1d21);border:1px solid #5a2e20}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--o);color:#111;font-weight:800;text-decoration:none;border-radius:14px;padding:14px;margin-top:12px;min-height:52px;font-size:19px}
+.btn.off{background:#2a2b30;color:var(--sub);pointer-events:none}
+.src{font-size:14px;color:var(--sub)}
+footer{max-width:860px;margin:0 auto;padding:24px 16px 40px;color:var(--sub);font-size:15px;border-top:1px solid var(--line)}
+@media (min-width:760px){h1{font-size:36px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="bar"><nav aria-label="選單"><a href="../app/">鐵友</a><a href="../1rm/">1RM</a><a href="../pace/">配速</a><a href="../pushup/">伏地挺身</a><a href="../rest/">休息</a></nav><a class="top-dl" data-dl="half-marathon-top" href="https://apps.apple.com/app/apple-store/id6832405827?pt=129766516&amp;ct=seo_half-marathon_top&amp;mt=8"><span class="long">免費</span>下載</a></div></header>
+<main>
+<h1>半馬配速表：目標時間、每公里配速、每 5 公里分段</h1>
+<p class="lead">半程馬拉松是 21.0975 公里。輸入目標時間，就知道每公里要多快、每個 5 公里大約幾點要到。</p>
+
+<section class="card" aria-label="目標時間換配速">
+<div class="row">
+<div><label for="th">目標時間：時</label><input id="th" type="number" inputmode="numeric" value="2" min="0"></div>
+<div><label for="tm">分</label><input id="tm" type="number" inputmode="numeric" value="0" min="0" max="59"></div>
+</div>
+<p class="big" id="tp"></p><p class="note" id="ts"></p>
+<table id="tsplit"><thead><tr><th>到達</th><th>累計時間</th></tr></thead><tbody><tr data-k="5"><td>5 公里</td><td class="t"></td></tr><tr data-k="10"><td>10 公里</td><td class="t"></td></tr><tr data-k="15"><td>15 公里</td><td class="t"></td></tr><tr data-k="20"><td>20 公里</td><td class="t"></td></tr><tr data-k="21.0975"><td>終點（21.1 公里）</td><td class="t"></td></tr></tbody></table>
+</section>
+<h2>半馬分段時間表（每 5 公里）</h2>
+<div class="card scroll"><table><thead><tr><th>到達</th><th>1:30</th><th>1:45</th><th>2:00</th><th>2:15</th><th>2:30</th><th>2:45</th><th>3:00</th></tr></thead><tbody>
+<tr><td>每公里配速</td><td>4:16</td><td>4:59</td><td>5:41</td><td>6:24</td><td>7:07</td><td>7:49</td><td>8:32</td></tr>
+<tr><td>5 公里</td><td>21:20</td><td>24:53</td><td>28:26</td><td>32:00</td><td>35:33</td><td>39:06</td><td>42:40</td></tr>
+<tr><td>10 公里</td><td>42:40</td><td>49:46</td><td>56:53</td><td>1:03:59</td><td>1:11:06</td><td>1:18:12</td><td>1:25:19</td></tr>
+<tr><td>15 公里</td><td>1:03:59</td><td>1:14:39</td><td>1:25:19</td><td>1:35:59</td><td>1:46:39</td><td>1:57:19</td><td>2:07:59</td></tr>
+<tr><td>20 公里</td><td>1:25:19</td><td>1:39:32</td><td>1:53:45</td><td>2:07:59</td><td>2:22:12</td><td>2:36:25</td><td>2:50:38</td></tr>
+<tr><td>終點（21.1 公里）</td><td>1:30:00</td><td>1:45:00</td><td>2:00:00</td><td>2:15:00</td><td>2:30:00</td><td>2:45:00</td><td>3:00:00</td></tr>
+</tbody></table></div>
+<p class="note">表頭是目標完賽時間；以全程平均配速計算。比賽有上下坡、轉彎和補給站，前半可以比表上稍慢一點，後半比較不會崩。</p>
+<h2>半馬完賽時間 vs 配速對照表</h2>
+<div class="card scroll"><table><thead><tr><th>完賽時間</th><th>每公里配速</th><th>時速</th><th>操場一圈</th></tr></thead><tbody>
+<tr><td>1:20</td><td>3:48</td><td>15.8</td><td>91 秒</td></tr>
+<tr><td>1:25</td><td>4:02</td><td>14.9</td><td>97 秒</td></tr>
+<tr><td>1:30</td><td>4:16</td><td>14.1</td><td>102 秒</td></tr>
+<tr><td>1:35</td><td>4:30</td><td>13.3</td><td>108 秒</td></tr>
+<tr><td>1:40</td><td>4:44</td><td>12.7</td><td>114 秒</td></tr>
+<tr><td>1:45</td><td>4:59</td><td>12.1</td><td>119 秒</td></tr>
+<tr><td>1:50</td><td>5:13</td><td>11.5</td><td>125 秒</td></tr>
+<tr><td>1:55</td><td>5:27</td><td>11.0</td><td>131 秒</td></tr>
+<tr><td>2:00</td><td>5:41</td><td>10.5</td><td>137 秒</td></tr>
+<tr><td>2:05</td><td>5:55</td><td>10.1</td><td>142 秒</td></tr>
+<tr><td>2:10</td><td>6:10</td><td>9.7</td><td>148 秒</td></tr>
+<tr><td>2:15</td><td>6:24</td><td>9.4</td><td>154 秒</td></tr>
+<tr><td>2:20</td><td>6:38</td><td>9.0</td><td>159 秒</td></tr>
+<tr><td>2:25</td><td>6:52</td><td>8.7</td><td>165 秒</td></tr>
+<tr><td>2:30</td><td>7:07</td><td>8.4</td><td>171 秒</td></tr>
+<tr><td>2:35</td><td>7:21</td><td>8.2</td><td>176 秒</td></tr>
+<tr><td>2:40</td><td>7:35</td><td>7.9</td><td>182 秒</td></tr>
+<tr><td>2:45</td><td>7:49</td><td>7.7</td><td>188 秒</td></tr>
+<tr><td>2:50</td><td>8:03</td><td>7.4</td><td>193 秒</td></tr>
+<tr><td>2:55</td><td>8:18</td><td>7.2</td><td>199 秒</td></tr>
+<tr><td>3:00</td><td>8:32</td><td>7.0</td><td>205 秒</td></tr>
+<tr><td>3:05</td><td>8:46</td><td>6.8</td><td>210 秒</td></tr>
+<tr><td>3:10</td><td>9:00</td><td>6.7</td><td>216 秒</td></tr>
+</tbody></table></div>
+<h2>更多跑步工具</h2>
+<div class="card"><ul><li><a href="../pace/">配速計算機</a>：目標時間換配速、配速換時速</li><li><a href="../5k/">5 公里配速表</a>：5K 成績對照、新手 9 週跑完 5 公里</li><li><a href="../marathon/">全馬配速表</a>：全馬破 4、破 5 分段時間</li><li><a href="../treadmill/">跑步機速度換配速</a>：時速 6～16 公里對照表</li></ul></div>
+<h2>健身知識</h2>
+<article class="card"><h3>用 10 公里成績推算半馬</h3><table><thead><tr><th>10 公里成績</th><th>半馬推算</th></tr></thead><tbody><tr><td>45:00</td><td>1:39:17</td></tr><tr><td>50:00</td><td>1:50:19</td></tr><tr><td>55:00</td><td>2:01:21</td></tr><tr><td>60:00</td><td>2:12:23</td></tr><tr><td>65:00</td><td>2:23:25</td></tr><tr><td>70:00</td><td>2:34:27</td></tr></tbody></table><p>這是 Riegel 公式的推算，前提是最長的練習跑有接近 15～18 公里。沒練過長距離，實際會慢不少。</p><p class="src">來源：<a href="https://en.wikipedia.org/wiki/Peter_Riegel">Peter Riegel 跑步成績推算公式</a></p></article>
+<article class="card"><h3>比賽當天別在前 5 公里衝太快</h3><p>起跑時人多、情緒高，很容易不知不覺跑得比計畫快。前 5 公里照表上的時間或稍慢一點，到 15 公里還有力氣再加速，通常比一開始就衝的人跑得好。手錶設好目標配速提醒，會比憑感覺準。</p></article>
+<section class="card dl" aria-label="下載鐵友">
+<h2 style="margin-top:0">設好比賽日，跑量和倒數一起看</h2>
+<p class="note">鐵友是台灣一位獨立開發者一個人做的重訓記錄 App：打開 10 秒知道今天練什麼，上次的重量自動帶好，還有 AI 教練。重訓記錄、菜單、伏地挺身、跑步紀錄都免費。</p>
+<a class="btn" data-dl="half-marathon-ios" href="https://apps.apple.com/app/apple-store/id6832405827?pt=129766516&amp;ct=seo_half-marathon&amp;mt=8">iPhone 免費下載（App Store）</a>
+<span class="btn off">Android 版預計 2027 年 2 月推出</span>
+</section>
+<h2>常見問題</h2>
+<details><summary>半馬破 2 小時要跑多快？</summary><p>平均配速要快於每公里 5:41，時速約 10.5 公里；10 公里大約要在 56:53 內到。</p></details>
+<details><summary>半馬 2 小時 30 分要多快？</summary><p>每公里 7:07，時速約 8.4 公里。</p></details>
+<details><summary>半馬是幾公里？</summary><p>21.0975 公里，是全程馬拉松（42.195 公里）的一半。</p></details>
+<details><summary>半馬關門時間多久？</summary><p>每場比賽不一樣，報名前請看大會公告的關門時間和各關卡時間。</p></details>
+<details><summary>鐵友可以設定比賽倒數嗎？</summary><p>可以。在鐵友的「我的比賽」加上比賽日期和目標，首頁會倒數；跑步課表（Pro）會依比賽日安排練習。</p></details>
+<p class="src">更新日期：2026-12-31</p>
+</main>
+<footer>
+<p>鐵友 IronMate｜<a href="https://claude.ai/artifact/Wvx9N28HY9A4cNSRNMUsCc">隱私權政策</a>｜<a href="mailto:smartlife1210@gmail.com">意見回饋</a></p>
+<p>更多理財與生活影片：<a href="https://www.youtube.com/@smartlife1210">思潮行者（YouTube）</a></p>
+</footer>
+<script>
+(function(){var h=document.getElementById('th'),m=document.getElementById('tm'),p=document.getElementById('tp'),s=document.getElementById('ts');
+function f2(x){x=Math.round(x);var a=Math.floor(x/3600),b=Math.floor(x%3600/60),c=x%60;return (a?a+':'+(b<10?'0':''):'')+b+':'+(c<10?'0':'')+c;}
+function f(){var t=(+h.value||0)*3600+(+m.value||0)*60;if(!(t>0)){p.textContent='—';s.textContent='';return;}var pc=t/21.0975;
+p.textContent='每公里 '+f2(pc);s.textContent='時速 '+(3600/pc).toFixed(1)+' 公里 · 操場一圈（400 公尺）'+Math.round(pc*0.4)+' 秒';
+document.querySelectorAll('#tsplit tr[data-k]').forEach(function(r){r.querySelector('.t').textContent=f2(pc*parseFloat(r.dataset.k));});}
+h.addEventListener('input',f);m.addEventListener('input',f);f();})();
+</script>
+<script>(function(){if(!/github.io$/.test(location.hostname))return;var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter='https://shujingtong.goatcounter.com/count';document.body.appendChild(s);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-dl]');if(a&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'ironmate-download-'+a.dataset.dl,title:'鐵友：點下載（'+a.dataset.dl+'）',event:true})},true)})();</script>
+</body>
+</html>
